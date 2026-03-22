@@ -10,12 +10,12 @@ const photos = [
     span: '',
   },
   {
-    src: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&auto=format&fit=crop',
+    src: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=80&auto=format&fit=crop',
     label: 'Color',
     span: '',
   },
   {
-    src: 'https://images.unsplash.com/photo-1527799820374-87591a16c725?w=600&q=80&auto=format&fit=crop',
+    src: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80&auto=format&fit=crop',
     label: 'Corte y Estilo',
     span: '',
   },
