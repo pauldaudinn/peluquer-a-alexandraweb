@@ -10,7 +10,7 @@ const photos = [
     span: '',
   },
   {
-    src: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80&auto=format&fit=crop',
+    src: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&auto=format&fit=crop',
     label: 'Color',
     span: '',
   },
