@@ -6,27 +6,27 @@ const photos = [
   },
   {
     src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&auto=format&fit=crop',
-    label: 'Bridal',
+    label: 'Novia',
     span: '',
   },
   {
     src: 'https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80&auto=format&fit=crop',
-    label: 'Colour',
+    label: 'Color',
     span: '',
   },
   {
     src: 'https://images.unsplash.com/photo-1527799820374-87591a16c725?w=600&q=80&auto=format&fit=crop',
-    label: 'Cut & Style',
+    label: 'Corte y Estilo',
     span: '',
   },
   {
     src: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=600&q=80&auto=format&fit=crop',
-    label: 'Treatment',
+    label: 'Tratamiento',
     span: '',
   },
   {
     src: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80&auto=format&fit=crop',
-    label: 'Highlights',
+    label: 'Mechas',
     span: '',
   },
 ]
@@ -39,10 +39,10 @@ export default function Gallery() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-16">
           <div>
             <span className="font-sans text-gold text-xs tracking-[0.3em] uppercase mb-5 block">
-              Our Work
+              Nuestro Trabajo
             </span>
             <h2 className="font-serif text-4xl md:text-5xl font-light text-cream leading-tight">
-              The art of transformation
+              El arte de la transformación
             </h2>
           </div>
           <a
@@ -56,7 +56,7 @@ export default function Gallery() {
               <circle cx="12" cy="12" r="4"/>
               <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
             </svg>
-            Follow on Instagram
+            Síguenos en Instagram
           </a>
         </div>
 
@@ -87,7 +87,7 @@ export default function Gallery() {
         {/* Instagram CTA */}
         <div className="text-center mt-12">
           <p className="font-sans text-cream/40 text-xs tracking-widest uppercase mb-6">
-            See more of our work
+            Ver más de nuestro trabajo
           </p>
           <a
             href="https://instagram.com"

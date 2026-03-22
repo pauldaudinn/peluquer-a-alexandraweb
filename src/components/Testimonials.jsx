@@ -3,39 +3,39 @@ import { useState } from 'react'
 
 const testimonials = [
   {
-    name: 'Sofia M.',
-    since: 'Client since 2019',
+    name: 'Sofía M.',
+    since: 'Clienta desde 2019',
     rating: 5,
-    text: 'Alexandra is more than a salon — it\'s a ritual. From the moment you walk in, you feel taken care of. They don\'t just cut or colour your hair; they genuinely advise you on what will work best for you. I always leave feeling like the best version of myself.',
-    service: 'Colour & Cut',
+    text: 'Alexandra es más que una peluquería — es un ritual. Desde que entras, te sientes cuidada. No solo te cortan o tiñen el pelo; te asesoran de verdad sobre lo que mejor te va. Siempre salgo sintiéndome la mejor versión de mí misma.',
+    service: 'Color y Corte',
   },
   {
     name: 'Lucía R.',
-    since: 'Client since 2021',
+    since: 'Clienta desde 2021',
     rating: 5,
-    text: 'I was nervous about a big change, but the team made me feel completely safe. They listened to every concern, showed me references, and walked me through each step. The result was beyond what I had imagined. My confidence completely transformed.',
+    text: 'Tenía miedo de hacer un cambio grande, pero el equipo me hizo sentir completamente tranquila. Me escucharon, me mostraron referencias y me explicaron cada paso. El resultado superó todo lo que imaginaba. Mi confianza se transformó por completo.',
     service: 'Balayage',
   },
   {
     name: 'Carmen V.',
-    since: 'Client since 2020',
+    since: 'Clienta desde 2020',
     rating: 5,
-    text: 'I\'ve tried many salons in Madrid and nothing compares. The attention to detail is exceptional — they remember your preferences, your lifestyle, even your last appointment. It feels personal every single time. Truly a luxury experience.',
-    service: 'Keratin Treatment',
+    text: 'He probado muchas peluquerías en la zona y nada se compara. La atención al detalle es excepcional — recuerdan tus preferencias, tu estilo de vida, incluso tu última cita. Se siente personal cada vez. Una experiencia de lujo de verdad.',
+    service: 'Tratamiento de Keratina',
   },
   {
     name: 'Isabel G.',
-    since: 'Client since 2022',
+    since: 'Clienta desde 2022',
     rating: 5,
-    text: 'I came in for my wedding trial and left completely in love with my look. The team understood exactly the vibe I wanted — elegant but natural. On my wedding day, I felt beautiful and myself. I cannot thank them enough.',
-    service: 'Bridal Styling',
+    text: 'Vine para la prueba de novia y me fui completamente enamorada de mi look. El equipo entendió exactamente el estilo que quería — elegante pero natural. El día de mi boda me sentí guapísima y yo misma. No puedo agradecerles lo suficiente.',
+    service: 'Peinado de Novia',
   },
   {
     name: 'Ana P.',
-    since: 'Client since 2018',
+    since: 'Clienta desde 2018',
     rating: 5,
-    text: 'Six years and I have never once considered going elsewhere. The consistency, the warmth, the expertise — Alexandra has become part of my life. My friends always ask who does my hair. I send them all here.',
-    service: 'Regular Client',
+    text: 'Seis años y nunca he pensado en ir a otra parte. La consistencia, la calidez, la profesionalidad — Alexandra se ha convertido en parte de mi vida. Mis amigas siempre me preguntan quién me hace el pelo. A todas las mando aquí.',
+    service: 'Clienta Habitual',
   },
 ]
 
@@ -48,10 +48,10 @@ export default function Testimonials() {
         {/* Header */}
         <div className="text-center mb-20">
           <span className="font-sans text-gold text-xs tracking-[0.3em] uppercase mb-5 block">
-            Client Stories
+            Lo Que Dicen Nuestras Clientas
           </span>
           <h2 className="font-serif text-4xl md:text-5xl font-light text-cream leading-tight">
-            Words from our clients
+            Palabras que nos llenan
           </h2>
           <div className="w-16 h-px bg-gold mx-auto mt-6" />
         </div>
@@ -86,7 +86,7 @@ export default function Testimonials() {
                   ? 'w-8 h-px bg-gold'
                   : 'w-4 h-px bg-cream/20 hover:bg-cream/40'
               }`}
-              aria-label={`View testimonial ${i + 1}`}
+              aria-label={`Ver testimonio ${i + 1}`}
             />
           ))}
         </div>

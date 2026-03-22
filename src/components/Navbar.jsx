@@ -2,11 +2,11 @@ import { useState, useEffect } from 'react'
 import { Menu, X } from 'lucide-react'
 
 const navLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Testimonials', href: '#testimonials' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact', href: '#booking' },
+  { label: 'Nosotros', href: '#about' },
+  { label: 'Servicios', href: '#services' },
+  { label: 'Opiniones', href: '#testimonials' },
+  { label: 'Galería', href: '#gallery' },
+  { label: 'Contacto', href: '#booking' },
 ]
 
 export default function Navbar() {
@@ -29,7 +29,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#" className="flex flex-col leading-none">
           <span className="font-serif text-2xl font-light text-cream tracking-widest">Alexandra</span>
-          <span className="font-sans text-[9px] text-gold tracking-[0.3em] uppercase">Hair Salon · Madrid</span>
+          <span className="font-sans text-[9px] text-gold tracking-[0.3em] uppercase">Peluquería · Rivas-Vaciamadrid</span>
         </a>
 
         {/* Desktop Nav */}
@@ -51,14 +51,14 @@ export default function Navbar() {
           href="#booking"
           className="hidden md:inline-block btn-primary text-[10px]"
         >
-          Book Now
+          Reservar Cita
         </a>
 
         {/* Mobile Menu Toggle */}
         <button
           className="md:hidden text-cream p-2"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle menu"
+          aria-label="Abrir menú"
         >
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
@@ -81,7 +81,7 @@ export default function Navbar() {
             ))}
             <li className="pt-4">
               <a href="#booking" className="btn-primary block text-center" onClick={() => setMenuOpen(false)}>
-                Book Now
+                Reservar Cita
               </a>
             </li>
           </ul>

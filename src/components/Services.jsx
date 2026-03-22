@@ -1,34 +1,34 @@
 const services = [
   {
     number: '01',
-    category: 'Colour',
-    title: 'Hair Colouring & Highlights',
-    desc: 'From sun-kissed balayage to rich, dimensional colour — precision work that enhances your natural beauty and suits your lifestyle.',
-    items: ['Balayage & Ombre', 'Full Colour', 'Highlights & Lowlights', 'Colour Correction'],
+    category: 'Color',
+    title: 'Coloración y Mechas',
+    desc: 'Desde el balayage más natural hasta colores ricos y con profundidad — un trabajo de precisión que realza tu belleza natural y se adapta a tu estilo de vida.',
+    items: ['Balayage y Ombré', 'Coloración Completa', 'Mechas y Luces', 'Corrección de Color'],
     img: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80&auto=format&fit=crop',
   },
   {
     number: '02',
-    category: 'Cut & Style',
-    title: 'Precision Cuts & Styling',
-    desc: 'Every cut begins with listening. We tailor each style to your face shape, hair texture, and daily routine — beautifully effortless.',
-    items: ['Women\'s Cut', 'Men\'s Cut', 'Blowout & Finish', 'Special Occasion Styling'],
+    category: 'Corte y Peinado',
+    title: 'Cortes de Precisión y Peinados',
+    desc: 'Cada corte comienza escuchándote. Adaptamos cada estilo a la forma de tu rostro, tu tipo de cabello y tu rutina diaria — elegante y sin esfuerzo.',
+    items: ['Corte Femenino', 'Corte Masculino', 'Brushing y Acabado', 'Peinados de Ocasión'],
     img: 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=80&auto=format&fit=crop',
   },
   {
     number: '03',
-    category: 'Treatments',
-    title: 'Nourishing Hair Treatments',
-    desc: 'Restore brilliance, strength, and softness with our professional treatment menu — personalised to your hair\'s unique needs.',
-    items: ['Keratin Treatment', 'Deep Conditioning', 'Scalp Treatment', 'Olaplex Repair'],
+    category: 'Tratamientos',
+    title: 'Tratamientos Capilares Nutritivos',
+    desc: 'Recupera el brillo, la fuerza y la suavidad con nuestro menú de tratamientos profesionales — personalizados según las necesidades únicas de tu cabello.',
+    items: ['Tratamiento de Keratina', 'Hidratación Profunda', 'Tratamiento de Cuero Cabelludo', 'Reparación Olaplex'],
     img: 'https://images.unsplash.com/photo-1522337913048-37b44c41cf06?w=600&q=80&auto=format&fit=crop',
   },
   {
     number: '04',
-    category: 'Bridal',
-    title: 'Bridal & Special Events',
-    desc: 'Your most important moments deserve perfection. We create timeless looks that photograph beautifully and last all day.',
-    items: ['Bridal Trial', 'Wedding Day Styling', 'Bridesmaid Packages', 'Event Up-dos'],
+    category: 'Novias',
+    title: 'Peinados de Novia y Eventos',
+    desc: 'Tus momentos más importantes merecen la perfección. Creamos looks atemporales que lucen increíbles en las fotos y duran todo el día.',
+    items: ['Prueba de Novia', 'Peinado el Día de la Boda', 'Paquetes para Damas de Honor', 'Recogidos y Semirecogidos'],
     img: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&auto=format&fit=crop',
   },
 ]
@@ -40,10 +40,10 @@ export default function Services() {
         {/* Header */}
         <div className="text-center mb-20">
           <span className="font-sans text-gold text-xs tracking-[0.3em] uppercase mb-5 block">
-            What We Offer
+            Lo Que Ofrecemos
           </span>
           <h2 className="font-serif text-4xl md:text-5xl font-light text-cream leading-tight">
-            Services crafted for you
+            Servicios hechos para ti
           </h2>
           <div className="w-16 h-px bg-gold mx-auto mt-6" />
         </div>
@@ -90,7 +90,7 @@ export default function Services() {
                   ))}
                 </ul>
                 <a href="#booking" className="btn-outline self-start text-[10px]">
-                  Book This Service
+                  Reservar Este Servicio
                 </a>
               </div>
             </div>

@@ -5,7 +5,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1800&q=80&auto=format&fit=crop"
-          alt="Luxury hair salon"
+          alt="Peluquería de lujo Alexandra"
           className="w-full h-full object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/80 to-transparent" />
@@ -21,13 +21,13 @@ export default function Hero() {
           <div className="flex items-center gap-4 mb-8">
             <div className="w-12 h-px bg-gold" />
             <span className="font-sans text-gold text-xs tracking-[0.3em] uppercase">
-              Hair Salon · Madrid
+              Peluquería · Rivas-Vaciamadrid
             </span>
           </div>
 
           {/* Main title */}
           <h1 className="font-serif text-5xl md:text-7xl font-light text-cream leading-[1.1] mb-6">
-            Where beauty
+            Donde la belleza
             <br />
             <em className="not-italic" style={{
               background: 'linear-gradient(135deg, #C9A96E 0%, #E8D5A3 50%, #C9A96E 100%)',
@@ -35,23 +35,24 @@ export default function Hero() {
               WebkitTextFillColor: 'transparent',
               backgroundClip: 'text',
             }}>
-              becomes art.
+              se convierte en arte.
             </em>
           </h1>
 
           {/* Subheadline */}
           <p className="font-sans text-cream/60 text-base md:text-lg font-light leading-relaxed mb-10 max-w-lg">
-            A sanctuary of elegance in the heart of Madrid. Personalised hair care crafted
-            by experts who listen, advise, and transform — so you leave feeling truly yourself.
+            Un espacio de elegancia en Rivas-Vaciamadrid. Cuidado capilar personalizado
+            por expertas que escuchan, asesoran y transforman — para que salgas sintiéndote
+            verdaderamente tú misma.
           </p>
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
             <a href="#booking" className="btn-primary text-center">
-              Book Your Experience
+              Reserva Tu Experiencia
             </a>
             <a href="#services" className="btn-outline text-center">
-              Explore Services
+              Ver Servicios
             </a>
           </div>
 
@@ -59,17 +60,17 @@ export default function Hero() {
           <div className="flex items-center gap-8 mt-16 pt-8 border-t border-cream/10">
             <div>
               <div className="font-serif text-3xl text-gold font-light">10+</div>
-              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Years of Excellence</div>
+              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Años de Experiencia</div>
             </div>
             <div className="w-px h-10 bg-cream/10" />
             <div>
               <div className="font-serif text-3xl text-gold font-light">500+</div>
-              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Happy Clients</div>
+              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Clientas Felices</div>
             </div>
             <div className="w-px h-10 bg-cream/10" />
             <div>
               <div className="font-serif text-3xl text-gold font-light">4.9</div>
-              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Google Rating</div>
+              <div className="font-sans text-cream/50 text-xs tracking-widest uppercase mt-1">Valoración Google</div>
             </div>
           </div>
         </div>
@@ -77,7 +78,7 @@ export default function Hero() {
 
       {/* Scroll indicator */}
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
-        <span className="font-sans text-cream/30 text-[10px] tracking-widest uppercase">Scroll</span>
+        <span className="font-sans text-cream/30 text-[10px] tracking-widest uppercase">Desliza</span>
         <div className="w-px h-12 bg-gradient-to-b from-gold/60 to-transparent animate-pulse" />
       </div>
     </section>

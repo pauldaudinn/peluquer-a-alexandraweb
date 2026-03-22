@@ -1,8 +1,8 @@
 import { Instagram, Phone, MapPin } from 'lucide-react'
 
 const links = {
-  Services: ['Hair Colouring', 'Balayage', 'Precision Cut', 'Treatments', 'Bridal Styling'],
-  Salon: ['About Us', 'Our Team', 'Gallery', 'Testimonials', 'Gift Cards'],
+  'Servicios': ['Coloración Capilar', 'Balayage', 'Corte de Precisión', 'Tratamientos', 'Peinado de Novia'],
+  'Peluquería': ['Quiénes Somos', 'Nuestro Equipo', 'Galería', 'Opiniones', 'Tarjetas Regalo'],
 }
 
 export default function Footer() {
@@ -11,10 +11,10 @@ export default function Footer() {
       {/* Top CTA Banner */}
       <div className="bg-gold/10 border-b border-gold/20 py-10 text-center">
         <p className="font-serif text-2xl md:text-3xl text-cream font-light italic mb-4">
-          "Ready to feel like yourself again?"
+          "¿Lista para sentirte tú misma de nuevo?"
         </p>
         <a href="#booking" className="btn-primary text-[10px]">
-          Book Your Appointment
+          Reservar Mi Cita
         </a>
       </div>
 
@@ -25,10 +25,10 @@ export default function Footer() {
           <div className="md:col-span-1">
             <div className="mb-6">
               <div className="font-serif text-2xl font-light text-cream tracking-widest">Alexandra</div>
-              <div className="font-sans text-[9px] text-gold tracking-[0.3em] uppercase mt-1">Hair Salon · Madrid</div>
+              <div className="font-sans text-[9px] text-gold tracking-[0.3em] uppercase mt-1">Peluquería · Rivas-Vaciamadrid</div>
             </div>
             <p className="font-sans text-cream/40 text-xs font-light leading-relaxed mb-8 max-w-[180px]">
-              A sanctuary of elegance where beauty becomes an art form.
+              Un espacio de elegancia donde la belleza se convierte en arte.
             </p>
             {/* Social */}
             <div className="flex gap-4">
@@ -44,7 +44,7 @@ export default function Footer() {
               <a
                 href="tel:+34912345678"
                 className="w-9 h-9 border border-cream/20 flex items-center justify-center hover:border-gold transition-colors duration-300 group"
-                aria-label="Call us"
+                aria-label="Llamar"
               >
                 <Phone size={14} className="text-cream/40 group-hover:text-gold transition-colors" />
               </a>
@@ -75,21 +75,22 @@ export default function Footer() {
           {/* Contact */}
           <div>
             <h4 className="font-sans text-cream/80 text-xs tracking-widest uppercase mb-6 font-medium">
-              Visit Us
+              Encuéntranos
             </h4>
             <div className="space-y-5">
               <div className="flex gap-3">
                 <MapPin size={13} className="text-gold flex-shrink-0 mt-0.5" />
                 <div className="font-sans text-cream/40 text-xs font-light leading-relaxed">
-                  Calle Serrano 45<br />
-                  Madrid 28001, Spain
+                  CC Santa Mónica, C. Aloe, 14<br />
+                  28522 Rivas-Vaciamadrid<br />
+                  Madrid, España
                 </div>
               </div>
               <div className="font-sans text-cream/40 text-xs font-light leading-relaxed">
-                <div className="text-cream/60 text-[10px] tracking-widest uppercase mb-2">Hours</div>
-                Mon–Fri: 9:00–20:00<br />
-                Sat: 9:00–18:00<br />
-                Sun: Closed
+                <div className="text-cream/60 text-[10px] tracking-widest uppercase mb-2">Horario</div>
+                Lun–Vie: 9:00–20:00<br />
+                Sáb: 9:00–18:00<br />
+                Dom: Cerrado
               </div>
               <a
                 href="tel:+34912345678"
@@ -104,14 +105,14 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-cream/10 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="font-sans text-cream/25 text-[10px] tracking-widest uppercase">
-            © {new Date().getFullYear()} Alexandra Hair Salon. All rights reserved.
+            © {new Date().getFullYear()} Peluquería Alexandra. Todos los derechos reservados.
           </p>
           <div className="flex gap-6">
             <a href="#" className="font-sans text-cream/25 text-[10px] tracking-widest uppercase hover:text-cream/50 transition-colors">
-              Privacy Policy
+              Política de Privacidad
             </a>
             <a href="#" className="font-sans text-cream/25 text-[10px] tracking-widest uppercase hover:text-cream/50 transition-colors">
-              Cookie Policy
+              Política de Cookies
             </a>
           </div>
         </div>

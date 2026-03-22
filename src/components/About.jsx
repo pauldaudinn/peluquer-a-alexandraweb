@@ -3,18 +3,18 @@ import { Sparkles, Heart, Award } from 'lucide-react'
 const values = [
   {
     icon: Sparkles,
-    title: 'Expert Consultation',
-    desc: 'Every visit begins with a personalised consultation. We listen to understand your lifestyle, your goals, and what truly makes you feel beautiful.',
+    title: 'Asesoramiento Personalizado',
+    desc: 'Cada visita comienza con una consulta personalizada. Escuchamos para entender tu estilo de vida, tus objetivos y lo que realmente te hace sentir guapa.',
   },
   {
     icon: Heart,
-    title: 'Warmth & Trust',
-    desc: 'Our clients return not just for the results — but for how we make them feel. A space where you are seen, valued, and cared for.',
+    title: 'Calidez y Confianza',
+    desc: 'Nuestras clientas vuelven no solo por los resultados — sino por cómo las hacemos sentir. Un espacio donde eres vista, valorada y cuidada con mimo.',
   },
   {
     icon: Award,
-    title: 'Premium Craftsmanship',
-    desc: 'We use only the finest professional products and continuously train in the latest techniques to deliver excellence with every visit.',
+    title: 'Excelencia Profesional',
+    desc: 'Utilizamos únicamente los mejores productos profesionales y nos formamos continuamente en las últimas técnicas para ofrecer resultados excepcionales en cada visita.',
   },
 ]
 
@@ -28,7 +28,7 @@ export default function About() {
             <div className="relative overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=80&auto=format&fit=crop"
-                alt="Alexandra salon interior"
+                alt="Interior de la peluquería Alexandra"
                 className="w-full h-[520px] object-cover"
               />
               {/* Gold frame accent */}
@@ -38,7 +38,7 @@ export default function About() {
             <div className="absolute -bottom-8 -right-4 md:-right-8 bg-charcoal border border-gold/30 p-6 shadow-2xl max-w-[200px]">
               <div className="font-serif text-4xl text-gold font-light mb-1">15</div>
               <div className="font-sans text-cream/60 text-xs tracking-widest uppercase leading-relaxed">
-                Years of artistry in Madrid
+                Años de arte capilar en Madrid
               </div>
             </div>
           </div>
@@ -46,21 +46,21 @@ export default function About() {
           {/* Text side */}
           <div>
             <span className="font-sans text-gold text-xs tracking-[0.3em] uppercase mb-5 block">
-              Our Philosophy
+              Nuestra Filosofía
             </span>
             <h2 className="font-serif text-4xl md:text-5xl font-light text-cream leading-tight mb-6">
-              More than a salon —<br />
-              <em className="not-italic text-gold/80">a transformation.</em>
+              Más que una peluquería —<br />
+              <em className="not-italic text-gold/80">una transformación.</em>
             </h2>
             <p className="font-sans text-cream/60 font-light leading-relaxed mb-4">
-              At Alexandra, we believe that a great hairstyle is a form of self-expression.
-              Since opening our doors in Madrid, we have built a reputation on trust,
-              artistry, and genuine human connection.
+              En Alexandra creemos que un buen peinado es una forma de expresión personal.
+              Desde que abrimos nuestras puertas en Rivas-Vaciamadrid, hemos construido
+              nuestra reputación sobre la confianza, la artesanía y la conexión humana genuina.
             </p>
             <p className="font-sans text-cream/60 font-light leading-relaxed mb-10">
-              Our team of passionate stylists are not just technicians — they are confidants.
-              People who take time to truly understand you, advise honestly, and create
-              results that feel authentically yours.
+              Nuestro equipo de estilistas apasionadas no son solo técnicas — son consejeras.
+              Personas que se toman el tiempo de entenderte de verdad, te asesoran con honestidad
+              y crean resultados que se sienten auténticamente tuyos.
             </p>
 
             {/* Values */}
