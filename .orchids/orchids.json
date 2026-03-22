@@ -1,0 +1,7 @@
+{
+  "startupCommands": [
+    "npm install; npm run dev"
+  ],
+  "projectId": "732b02c6-e8e5-45c9-8c87-c9f5faf28eeb",
+  "templateId": "any"
+}
