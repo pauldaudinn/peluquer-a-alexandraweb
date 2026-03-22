@@ -21,7 +21,7 @@ const services = [
     title: 'Tratamientos Capilares Nutritivos',
     desc: 'Recupera el brillo, la fuerza y la suavidad con nuestro menú de tratamientos profesionales — personalizados según las necesidades únicas de tu cabello.',
     items: ['Tratamiento de Keratina', 'Hidratación Profunda', 'Tratamiento de Cuero Cabelludo', 'Reparación Olaplex'],
-    img: 'https://images.unsplash.com/photo-1522337913048-37b44c41cf06?w=600&q=80&auto=format&fit=crop',
+    img: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&auto=format&fit=crop',
   },
   {
     number: '04',

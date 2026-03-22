@@ -8,7 +8,7 @@ const photos = [
     label: 'Novia',
   },
   {
-    src: 'https://images.unsplash.com/photo-1522337913048-37b44c41cf06?w=800&q=80&auto=format&fit=crop',
+    src: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&q=80&auto=format&fit=crop',
     label: 'Color',
   },
   {
